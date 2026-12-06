@@ -189,6 +189,7 @@ const C=M.CLIPS={
  cel_arms:{dur:.6,loop:1,keys:[[0,{sL:-2.8,sR:-2.5,sLz:-.4,sRz:.4,eL:-.2,eR:-.3}],[.5,{sL:-2.5,sR:-2.9,sLz:-.4,sRz:.4,eL:-.3,eR:-.2}],[1,{sL:-2.8,sR:-2.5,sLz:-.4,sRz:.4,eL:-.2,eR:-.3}]]},
  wave:{dur:1.2,keys:[[.2,{sR:-2.6,sRz:.5,eR:-.6}],[.35,{sR:-2.6,sRz:.8,eR:-.3}],[.5,{sR:-2.6,sRz:.4,eR:-.7}],[.65,{sR:-2.6,sRz:.8,eR:-.3}],[.8,{sR:-2.6,sRz:.5,eR:-.6}]]}};
 for(const k in C)compile(C[k]);
+M.addClip=(n,c)=>{M.CLIPS[n]=compile(c);};
 M.CEL={rayo:'cel_bolt',tifon:'cel_knee',danza:'cel_flip',muro:'cel_chest',fenix:'cel_wings',sombra:'cel_bow'};
 
 /* estirada del portero (paramétrica) */

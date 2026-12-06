@@ -22,6 +22,7 @@ Juego de fútbol arcade 3D, cuatro contra cuatro, en un estadio nocturno lleno d
   - TV;
   - tercera persona, detrás de tu jugador;
   - primera persona, desde sus ojos.
+  - En tercera y primera persona puedes girar la vista arrastrando con el ratón o el dedo, y acercar o alejar con la rueda. La vista vuelve sola detrás del jugador.
 - **Estadio completo**:
   - gradas de dos pisos con techo y focos;
   - casi 5.000 aficionados animados que saltan, levantan los brazos y hacen la ola;
@@ -33,6 +34,7 @@ Juego de fútbol arcade 3D, cuatro contra cuatro, en un estadio nocturno lleno d
   - choques entre jugadores con empuje según la masa, y tropiezos en los choques fuertes;
   - balón contra el cuerpo y la cabeza, con bloqueos y cabezazos automáticos;
   - postes, larguero, red y vallas.
+- **Árbitro animado** que sigue el juego, pita el saque y el final, y señala el centro tras cada gol. Es un obstáculo más: el balón rebota en él y los jugadores pueden arrollarlo.
 - **Repetición** de cada gol a cámara lenta, con planos cinematográficos (se salta con cualquier botón).
 - **Radar** del campo y efectos especiales: estelas de fantasmas, rayos, ondas de choque, cámara lenta y confeti.
 - **Tres skins por personaje**, que se desbloquean con las monedas ganadas en los partidos (se guardan en el navegador).
@@ -51,6 +53,7 @@ Abre `index.html` en un navegador para jugar.
 | Regate / barrida | Q |
 | Especial | F |
 | Cambiar cámara | C |
+| Girar la cámara / zoom | Arrastrar con el ratón o el dedo / rueda |
 | Pausa | P o Esc |
 
 ## Código
